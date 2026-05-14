@@ -1,16 +1,42 @@
-# React + Vite
+# IIM Sirmaur Online MBA Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive landing page developed for the IIM Sirmaur Online MBA program using React.js and Vite.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is designed to showcase the Online MBA in Data Science & AI program offered by IIM Sirmaur. The landing page includes program highlights, eligibility details, and a lead generation form for brochure download.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive Landing Page
+- Sticky Navigation Bar
+- Hero Section with CTA
+- Program Highlights Section
+- Eligibility & Important Dates
+- Lead Generation Form
+- Form Validation
+- Smooth Scrolling Navigation
+- Modern UI Design
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Vite
+- CSS3
+- JavaScript
+
+## Folder Structure
+
+```bash
+src/
+ ├── components/
+ │    ├── Navbar.jsx
+ │    ├── Hero.jsx
+ │    ├── Features.jsx
+ │    ├── Eligibility.jsx
+ │    ├── LeadForm.jsx
+ │    └── Footer.jsx
+ │
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
