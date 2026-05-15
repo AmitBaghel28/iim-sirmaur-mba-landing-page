@@ -55,6 +55,7 @@ button{
 }
 
 .nav-btn a{
+    display: inline-block;
     text-decoration: none;
     background-color: #d4af37;
     color: #081b33;
